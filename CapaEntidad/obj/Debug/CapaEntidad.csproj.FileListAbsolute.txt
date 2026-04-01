@@ -1,0 +1,12 @@
+C:\Users\Cristhian Taveras\source\repos\CapaPresentación\CapaEntidad\bin\Debug\CapaEntidad.dll
+C:\Users\Cristhian Taveras\source\repos\CapaPresentación\CapaEntidad\bin\Debug\CapaEntidad.pdb
+C:\Users\Cristhian Taveras\source\repos\CapaPresentación\CapaEntidad\obj\Debug\CapaEntidad.csproj.AssemblyReference.cache
+C:\Users\Cristhian Taveras\source\repos\CapaPresentación\CapaEntidad\obj\Debug\CapaEntidad.csproj.CoreCompileInputs.cache
+C:\Users\Cristhian Taveras\source\repos\CapaPresentación\CapaEntidad\obj\Debug\CapaEntidad.dll
+C:\Users\Cristhian Taveras\source\repos\CapaPresentación\CapaEntidad\obj\Debug\CapaEntidad.pdb
+C:\Users\Cristhian Taveras\source\repos\SystemBuilding\CapaEntidad\bin\Debug\CapaEntidad.dll
+C:\Users\Cristhian Taveras\source\repos\SystemBuilding\CapaEntidad\bin\Debug\CapaEntidad.pdb
+C:\Users\Cristhian Taveras\source\repos\SystemBuilding\CapaEntidad\obj\Debug\CapaEntidad.csproj.AssemblyReference.cache
+C:\Users\Cristhian Taveras\source\repos\SystemBuilding\CapaEntidad\obj\Debug\CapaEntidad.csproj.CoreCompileInputs.cache
+C:\Users\Cristhian Taveras\source\repos\SystemBuilding\CapaEntidad\obj\Debug\CapaEntidad.dll
+C:\Users\Cristhian Taveras\source\repos\SystemBuilding\CapaEntidad\obj\Debug\CapaEntidad.pdb
